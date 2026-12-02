@@ -1,6 +1,6 @@
 # Musicbed 汉化插件（Tampermonkey）
 
-> 适用于 Microsoft Edge / Google Chrome 的 Musicbed 中文化油猴脚本。
+> 适用于可安装用户脚本管理器的 Musicbed 中文化脚本（Tampermonkey、Violentmonkey 等均可）。
 > 作者：**羊阿闹** · B 站：<https://space.bilibili.com/23785358>
 
 安装后打开 [musicbed.com](https://www.musicbed.com/) 自动生效，无需额外操作。
@@ -23,11 +23,11 @@
 
 ## 安装
 
-1. 安装 [Tampermonkey](https://www.tampermonkey.net/)（Edge 加载项商店 / Chrome 应用商店均可）。
-2. 下载本仓库的 `musicbed-zh-cn.user.js`，拖进浏览器窗口，在 Tampermonkey 弹窗中点击「安装」。
+1. 安装任意用户脚本管理器，例如 [Tampermonkey](https://www.tampermonkey.net/) 或 Violentmonkey。
+2. 下载本仓库的 `musicbed-zh-cn.user.js`，拖进浏览器窗口，在脚本管理器弹窗中点击「安装」。
 3. 打开 <https://www.musicbed.com/>，脚本自动运行。
 
-也可以打开 Tampermonkey 管理面板 →「+」新建脚本 → 粘贴脚本全文 → `Ctrl + S` 保存。
+也可以在脚本管理器的管理面板中「新建脚本」→ 粘贴脚本全文 → 保存。
 
 ## 开关
 
@@ -51,8 +51,8 @@
 
 ## 文件
 
-- `musicbed-zh-cn.user.js` —— 油猴脚本本体
-- `使用说明.md` —— 详细安装与自定义说明
+- `musicbed-zh-cn.user.js` —— 用户脚本本体
+- `README.md` —— 安装与自定义说明
 
 ## 说明
 
